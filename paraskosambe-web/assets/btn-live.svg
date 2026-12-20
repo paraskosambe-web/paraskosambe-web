@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 216" width="120" height="216" role="img" aria-label="Open live demo">
+<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1B3A52"/></pattern></defs><rect width="120" height="216" fill="#0F2433"/><rect width="120" height="216" fill="url(#g)" opacity=".55"/><rect x=".5" y=".5" width="119" height="215" fill="none" stroke="#EDEBE4" stroke-opacity=".28"/>
+<circle cx="60" cy="92" r="7" fill="none" stroke="#7FD3E0" stroke-width="2"><animate attributeName="r" values="7;26" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0" dur="2.4s" repeatCount="indefinite"/></circle>
+<circle cx="60" cy="92" r="7" fill="#7FD3E0"/>
+<text x="60" y="140" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#EDEBE4">Live demo</text>
+<line x1="34" y1="152" x2="86" y2="152" stroke="#F4B04A" stroke-width="2"/>
+</svg>
